@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="56" viewBox="0 0 150 56">
+  <!-- Inia wordmark, recreated from the logo Monica provided: tall, narrow, heavy black letters -->
+  <g fill="none" stroke="#111" stroke-width="11" stroke-linejoin="round">
+    <!-- I -->
+    <path d="M9 4 V52"/>
+    <!-- N -->
+    <path d="M30 52 V4 L55 52 V4" stroke-linecap="butt"/>
+    <!-- I -->
+    <path d="M77 4 V52"/>
+    <!-- A (arched, like the logo) -->
+    <path d="M98 52 V20 a16 16 0 0 1 32 0 V52"/>
+    <path d="M98 34 H130" stroke-width="9"/>
+  </g>
+</svg>
